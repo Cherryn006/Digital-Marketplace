@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Buyer Login | LocalLoop</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .buyer-login-page {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px 16px;
+            background: linear-gradient(135deg, #eaf2ff, #f8faff);
+        }
+
+        .buyer-login-card {
+            background: white;
+            width: 100%;
+            max-width: 430px;
+            padding: 40px;
+            border-radius: 18px;
+            box-shadow: 0 10px 35px rgba(0,0,0,0.08);
+        }
+
+        .buyer-login-card h1 {
+            text-align: center;
+            margin-bottom: 10px;
+            color: #234b8b;
+        }
+
+        .buyer-login-card .subtitle {
+            text-align: center;
+            color: #777;
+            margin-bottom: 30px;
+        }
+
+        .buyer-login-card label {
+            display: block;
+            margin: 15px 0 7px;
+            font-weight: 600;
+        }
+
+        .buyer-login-card input {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 15px;
+        }
+
+        .buyer-login-card button {
+            width: 100%;
+            margin-top: 22px;
+            padding: 14px;
+            border: none;
+            border-radius: 8px;
+            background: #2855a6;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .buyer-login-card button:hover {
+            background: #183c80;
+        }
+
+        .buyer-login-card button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        .login-message {
+            margin-top: 15px;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        .login-links {
+            text-align: center;
+            margin-top: 22px;
+            line-height: 2;
+        }
+
+        .login-links a {
+            color: #2855a6;
+            text-decoration: none;
+        }
+
+        @media(max-width: 480px) {
+            .buyer-login-card {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="buyer-login-page">
+
+        <div class="buyer-login-card">
+
+            <h1>LocalLoop</h1>
+
+            <p class="subtitle">
+                Buyer Login
+            </p>
+
+            <form id="buyerLoginForm">
+
+                <label for="buyerEmail">
+                    Email Address
+                </label>
+
+                <input
+                    type="email"
+                    id="buyerEmail"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label for="buyerPassword">
+                    Password
+                </label>
+
+                <input
+                    type="password"
+                    id="buyerPassword"
+                    placeholder="Enter your password"
+                    required
+                >
+
+                <button type="submit" id="buyerLoginButton">
+                    Login as Buyer
+                </button>
+
+                <p
+                    id="buyerLoginMessage"
+                    class="login-message"
+                    aria-live="polite">
+                </p>
+
+            </form>
+
+            <div class="login-links">
+
+                <p>
+                    New to LocalLoop?
+                    <a href="index.html#account">
+                        Create an account
+                    </a>
+                </p>
+
+                <p>
+                    <a href="index.html">
+                        Back to Home
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/supabase.js"></script>
+    <script src="js/buyer-login.js"></script>
+
+</body>
+</html>
